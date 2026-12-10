@@ -4,6 +4,6 @@ class Program
 {
     static void Main()
     {
-        Console.WriteLine("Bonjour GitHub !");
+        Console.WriteLine("Hello, GitHub! Je m'appelle Ahlam Naghza");
     }
 }
